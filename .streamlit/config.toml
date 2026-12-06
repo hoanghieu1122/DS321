@@ -1,0 +1,46 @@
+# Premium Automotive Analytics Design System
+
+[theme]
+base = "light"
+font = "'Be Vietnam Pro':https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap"
+headingFont = "'Be Vietnam Pro':https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+headingFontSizes = ["26px", "19px", "16px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.45rem"
+metricValueFontWeight = 700
+baseRadius = "0.875rem"
+buttonRadius = "0.625rem"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+
+primaryColor = "#1D4ED8"
+backgroundColor = "#F5F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172033"
+linkColor = "#1D4ED8"
+borderColor = "#E2E8F0"
+blueColor = "#1D4ED8"
+greenColor = "#16A34A"
+yellowColor = "#F59E0B"
+orangeColor = "#F59E0B"
+redColor = "#DC2626"
+grayColor = "#64748B"
+
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F8FAFC"
+dataframeHeaderTextColor = "#475569"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F7FB"
+textColor = "#172033"
+borderColor = "#E2E8F0"
+primaryColor = "#1D4ED8"
+paddingTop = "0.75rem"
+paddingBottom = "1.5rem"

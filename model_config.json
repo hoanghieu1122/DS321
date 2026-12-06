@@ -1,0 +1,125 @@
+{
+  "dataset_name": "US EPA Fuel Economy (2015–2026)",
+  "n_samples": 14049,
+  "mean_liters_per_100km": 10.7433,
+  "median_liters_per_100km": 10.6916,
+  "min_liters_per_100km": 3.9867,
+  "max_liters_per_100km": 26.135,
+  "model_year_min": 2015,
+  "model_year_max": 2026,
+  "thresholds": {
+    "tiet_kiem_max": 7.5,
+    "trung_binh_max": 10.5
+  },
+  "class_counts": {
+    "Hao xăng": 7131,
+    "Trung bình": 5728,
+    "Tiết kiệm": 1190
+  },
+  "fuel_type_means": {
+    "Diesel": 9.41,
+    "Hybrid": 8.98,
+    "Premium Gasoline": 11.62,
+    "Regular Gasoline": 10.49
+  },
+  "feature_options": {
+    "make": [
+      "Acura",
+      "Alfa Romeo",
+      "Aston Martin",
+      "Audi",
+      "BMW",
+      "Bentley",
+      "Bugatti",
+      "Buick",
+      "Cadillac",
+      "Chevrolet",
+      "Chrysler",
+      "Dodge",
+      "Ferrari",
+      "Fiat",
+      "Ford",
+      "GMC",
+      "Genesis",
+      "Honda",
+      "Hyundai",
+      "INEOS Automotive",
+      "Infiniti",
+      "Jaguar",
+      "Jeep",
+      "Karma",
+      "Kia",
+      "Koenigsegg",
+      "Lamborghini",
+      "Land Rover",
+      "Lexus",
+      "Lincoln",
+      "Lotus",
+      "MINI",
+      "Maserati",
+      "Mazda",
+      "McLaren Automotive",
+      "Mercedes-Benz",
+      "Mini",
+      "Mitsubishi",
+      "Mobility Ventures LLC",
+      "Nissan",
+      "Pagani",
+      "Polestar",
+      "Porsche",
+      "RUF Automobile",
+      "Ram",
+      "Rolls-Royce",
+      "Roush Performance",
+      "STI",
+      "Scion",
+      "Subaru",
+      "Toyota",
+      "Volkswagen",
+      "Volvo",
+      "smart"
+    ],
+    "vehicle_class": [
+      "Coupe / Sports / Subcompact",
+      "Minivan / Wagon",
+      "Pickup Truck",
+      "SUV / Crossover",
+      "Sedan / Compact / Midsize",
+      "Van / Commercial"
+    ],
+    "cylinders": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      12,
+      16
+    ],
+    "transmission_type": [
+      "CVT",
+      "Automatic",
+      "Manual"
+    ],
+    "drive_type": [
+      "FWD",
+      "AWD / 4WD",
+      "RWD"
+    ],
+    "fuel_type": [
+      "Hybrid",
+      "Regular Gasoline",
+      "Premium Gasoline",
+      "Diesel"
+    ]
+  },
+  "feature_ranges": {
+    "engine_size_l": {
+      "min": 0.6,
+      "max": 8.4,
+      "median": 3.0
+    }
+  }
+}
